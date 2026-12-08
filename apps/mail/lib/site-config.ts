@@ -1,7 +1,7 @@
 import { APP_URL } from '@/lib/runtime-urls';
-const TITLE = 'EgorMail';
+const TITLE = 'AI Office 360 Email';
 const DESCRIPTION =
-  'EgorMail is an AI-powered inbox that runs on your own private cloud computer. Your mail, your machine, your data.';
+  'AI Office 360 Email is an AI-powered inbox that runs on your own private cloud computer. Your mail, your machine, your data.';
 
 export const siteConfig = {
   title: TITLE,
@@ -9,7 +9,7 @@ export const siteConfig = {
   icons: {
     icon: '/favicon.ico',
   },
-  applicationName: 'EgorMail',
+  applicationName: 'AI Office 360 Email',
   creator: 'CloudComputerAI',
   openGraph: {
     title: TITLE,

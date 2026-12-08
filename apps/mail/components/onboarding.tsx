@@ -5,12 +5,12 @@ import confetti from 'canvas-confetti';
 
 const steps: { title: string; description: ReactNode; video?: string }[] = [
   {
-    title: 'Welcome to EgorMail!',
+    title: 'Welcome to AI Office 360 Email!',
     description: 'Your new intelligent email experience starts here.',
   },
   {
     title: 'Chat with your inbox',
-    description: 'EgorMail allows you to chat with your inbox, and take actions on your behalf.',
+    description: 'AI Office 360 Email allows you to chat with your inbox, and take actions on your behalf.',
   },
   {
     title: 'AI Compose & Reply',
@@ -18,7 +18,7 @@ const steps: { title: string; description: ReactNode; video?: string }[] = [
   },
   {
     title: 'Label your emails',
-    description: 'EgorMail helps you label your emails to focus on what matters.',
+    description: 'AI Office 360 Email helps you label your emails to focus on what matters.',
   },
   {
     title: 'Coming Soon',

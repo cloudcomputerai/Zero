@@ -93,29 +93,9 @@ export default function HomeContent() {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="mx-auto mb-4 max-w-2xl text-center text-base font-medium text-[#B7B7B7] md:text-lg"
         >
-          EgorMail is an AI-native email client that manages your inbox, so you don&apos;t have to.
+          AI Office 360 Email is an AI-native email client that manages your inbox, so you don&apos;t have to.
         </motion.p>
         <p className="mb-4 ml-0.5 text-xs text-[#B7B7B7]/60">No credit card required.</p>
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="border-input/50 mb-6 inline-flex items-center gap-4 rounded-full border border-[#2A2A2A] bg-[#1E1E1E] px-4 py-1"
-        >
-          <Link to="https://yc.vc" target="_blank" className="flex items-center gap-2 text-sm">
-            Backed by
-            <span>
-              <img
-                src="/yc-small.svg"
-                alt="Y Combinator"
-                className="rounded-[2px]"
-                width={18}
-                height={18}
-              />
-            </span>
-            Combinator
-          </Link>
-        </motion.div>
 
         {/* Get Started button only visible for mobile screens */}
         <motion.div
@@ -169,7 +149,7 @@ export default function HomeContent() {
                 <TabsContent key={tab.value} value={tab.value}>
                   <img
                     src="/email-preview.png"
-                    alt="EgorMail Preview"
+                    alt="AI Office 360 Email Preview"
                     width={1920}
                     height={1080}
                     className="relative hidden md:block"
@@ -185,7 +165,7 @@ export default function HomeContent() {
       <div className="flex items-center justify-center px-4 md:hidden">
         <img
           src="/email-preview.png"
-          alt="EgorMail Preview"
+          alt="AI Office 360 Email Preview"
           width={1920}
           height={1080}
           className="mt-10 h-fit w-full rounded-xl border"
@@ -1092,7 +1072,7 @@ export default function HomeContent() {
                         <div className="flex flex-1 items-center justify-start gap-3">
                           <div className="flex items-center justify-start gap-1">
                             <div className="text-base-gray-950 justify-start text-sm leading-none">
-                              Adam from EgorMail
+                              Adam from AI Office 360 Email
                             </div>
                             <div className="justify-start text-center text-sm leading-none text-[#8C8C8C]">
                               [9]

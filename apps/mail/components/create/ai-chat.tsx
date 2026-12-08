@@ -153,7 +153,7 @@ export function AIChat({
             className="absolute inset-0 flex cursor-pointer flex-col items-center justify-center px-6"
           >
             <TextShimmer className="text-center text-xl font-medium">
-              Upgrade to EgorMail Pro for unlimited AI chat
+              Upgrade to AI Office 360 Email Pro for unlimited AI chat
             </TextShimmer>
             <Button className="mt-2 h-8 w-52">Start 7 day free trial</Button>
           </div>

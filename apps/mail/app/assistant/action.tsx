@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Link } from 'react-router';
 
 export const meta = () => [
-  { title: 'Review action · EgorMail' },
+  { title: 'Review action · AI Office 360 Email' },
   { name: 'referrer', content: 'no-referrer' },
   { name: 'robots', content: 'noindex, nofollow' },
 ];

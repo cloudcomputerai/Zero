@@ -1,26 +1,9 @@
-import { LinkedIn, Twitter, Discord } from '../icons/icons';
 import { motion } from 'motion/react';
 import { Button } from '../ui/button';
 import { Link } from 'react-router';
 import { useRef } from 'react';
 
-const socialLinks = [
-  {
-    name: 'Twitter',
-    href: 'https://x.com/mail0dotcom',
-    icon: Twitter,
-  },
-  {
-    name: 'LinkedIn',
-    href: 'https://www.linkedin.com/company/mail0/',
-    icon: LinkedIn,
-  },
-  {
-    name: 'Discord',
-    href: 'https://discord.gg/mail0',
-    icon: Discord,
-  },
-];
+const socialLinks: { name: string; href: string; icon: React.ComponentType<{ className?: string }> }[] = [];
 
 export default function Footer() {
   const ref = useRef(null);
@@ -62,7 +45,7 @@ export default function Footer() {
                 className="hidden flex-col items-center justify-start md:flex"
               >
                 <div className="justify-start text-center text-lg leading-7 font-normal text-white lg:text-2xl">
-                  Get started and see how EgorMail helps you process your inbox in a fraction of the
+                  Get started and see how AI Office 360 Email helps you process your inbox in a fraction of the
                   time.
                 </div>
               </motion.div>
@@ -103,22 +86,6 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <div className="flex items-center justify-start gap-3">
-              <div className="justify-start text-base leading-none font-normal text-white opacity-80">
-                Backed by
-              </div>
-              <a href="https://www.ycombinator.com" target="_blank" rel="noopener noreferrer">
-                <div className="relative w-36 overflow-hidden">
-                  <img
-                    src="/yc.svg"
-                    className="bg-transparent"
-                    alt="logo"
-                    width={100}
-                    height={100}
-                  />
-                </div>
-              </a>
-            </div>
           </div>
           <div className="flex flex-1 items-start justify-end gap-10 opacity-0 md:opacity-100">
             <div className="inline-flex flex-col items-start justify-start gap-5">
@@ -127,13 +94,11 @@ export default function Footer() {
               </div>
               <div className="flex flex-col items-start justify-start gap-4 self-stretch">
                 <a
-                  target="_blank"
-                  rel="noreferrer"
-                  href="https://trust.inc/zero"
+                  href="/terms"
                   className="w-full"
                 >
-                  <div className="justify-start self-stretch text-base leading-none font-normal text-white opacity-80 transition-opacity hover:opacity-100">
-                    SOC2
+                  <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
+                    Terms
                   </div>
                 </a>
                 <a href="/privacy" className="w-full" target="_blank">
@@ -149,33 +114,31 @@ export default function Footer() {
               </div>
               <div className="flex flex-col items-start justify-start gap-4 self-stretch">
                 <a
-                  href="https://x.com/nizzyabi/status/1918064165530550286"
+                  href="/login"
                   className="w-full"
-                  target="_blank"
-                  rel="noreferrer"
                 >
                   <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
-                    Chat with EgorMail
+                    Get started
                   </div>
                 </a>
                 <a
-                  href="https://x.com/nizzyabi/status/1918051282881069229"
+                  href="https://cloudcomputerai.com/pricing/"
                   className="w-full"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
-                    Egor AI
+                    Pricing
                   </div>
                 </a>
                 <a
-                  href="https://x.com/nizzyabi/status/1919292505260249486"
+                  href="https://cloudcomputerai.com/ai-office/"
                   className="w-full"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
-                    Shortcuts
+                    AI Office 360
                   </div>
                 </a>
               </div>
@@ -185,24 +148,24 @@ export default function Footer() {
                 Company
               </div>
               <div className="flex flex-col items-start justify-start gap-4 self-stretch">
-                <a target="_blank" href="/contributors" className="w-full">
-                  <div className="justify-start self-stretch text-base leading-none font-normal text-white opacity-80 transition-opacity hover:opacity-100">
-                    Contributors
-                  </div>
-                </a>
-                <a target="_blank" href="/about" className="w-full">
-                  <div className="justify-start self-stretch text-base leading-none font-normal text-white opacity-80 transition-opacity hover:opacity-100">
+                <a
+                  href="https://cloudcomputerai.com/about/"
+                  className="w-full"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
                     About
                   </div>
                 </a>
                 <a
+                  href="https://cloudcomputerai.com/"
+                  className="w-full"
                   target="_blank"
                   rel="noreferrer"
-                  href="https://github.com/Mail-0/Zero"
-                  className="w-full"
                 >
-                  <div className="justify-start self-stretch text-base leading-none font-normal text-white opacity-80 transition-opacity hover:opacity-100">
-                    Github
+                  <div className="justify-start self-stretch text-base leading-none text-white opacity-80 transition-opacity hover:opacity-100">
+                    Cloud Computer AI.com
                   </div>
                 </a>
               </div>
@@ -213,11 +176,11 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-start gap-6 self-stretch">
           <div className="inline-flex items-center justify-between self-stretch">
             <div className="justify-start text-xs leading-tight font-medium text-white opacity-80 sm:text-sm">
-              © 2026 CloudComputerAI · EgorMail is built on the open-source EgorMail project (MIT)
+              © 2026 Cloud Computer AI.com · AI Office 360 Email is built on the open-source Zero project (MIT)
             </div>
             <div className="flex items-center justify-start gap-4">
               <Link
-                to="/about"
+                to="https://cloudcomputerai.com/about/"
                 className="justify-start text-sm leading-tight font-normal text-white/70 opacity-80 transition-opacity hover:opacity-100"
               >
                 About

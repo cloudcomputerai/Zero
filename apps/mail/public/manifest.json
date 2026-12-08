@@ -1,7 +1,7 @@
 {
-  "name": "EgorMail",
-  "short_name": "EgorMail",
-  "description": "EgorMail: an AI-powered inbox on your own private cloud computer.",
+  "name": "AI Office 360 Email",
+  "short_name": "Office Email",
+  "description": "AI Office 360 Email: an AI-powered inbox on your own private cloud computer.",
   "scope": "/",
   "start_url": "/mail/inbox",
   "display": "standalone",
